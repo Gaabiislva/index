@@ -1319,7 +1319,7 @@ tbody td:first-child {
       <div class="supplier-card">
         <div class="sc-name">IGREEN</div>
         <div class="sc-row"><span class="sc-label">Mês ref.</span><span class="sc-val">≤ 3 meses</span></div>
-        <div class="sc-row"><span class="sc-label">Cálculo</span><span class="sc-val">3-6-12m</span></div>
+        <div class="sc-row"><span class="sc-label">Cálculo</span><span class="sc-val">12-6-3-2-1m</span></div>
         <div class="sc-row"><span class="sc-label">Dados por</span><span class="sc-val">Fatura ou Doc.</span></div>
         <div class="sc-row"><span class="sc-label">Mínimo</span><span class="sc-val">100 kWh</span></div>
         <div class="sc-row"><span class="sc-label">ICMS &lt;17%</span><span class="sc-val red">NÃO</span></div>
@@ -1381,7 +1381,7 @@ tbody td:first-child {
             <td>Meses de cálculo do consumo</td>
             <td>3-6-12</td><td>6-12</td><td>12</td><td>1</td><td>12</td>
             <td>6</td><td>6-12</td><td>6-12</td><td>6-12</td><td>12</td><td>12</td>
-            <td>12</td>
+            <td>12-6-3-2-1</td>
             <td>12</td>
             <td>12</td>
             <td>3-6-12</td>
@@ -2064,7 +2064,7 @@ const suppliers = {
     '⏱ Prazo de cancelamento: 120 dias. Prazo de injeção: 90 dias.',
     '🏢 Atendimento e pós-venda: iGreen.',
   ] },
-  igreen: { name:'IGREEN', mesRef:'≤ 3 meses anteriores ao atual', calculo:'3, 6 ou 12 meses', dadosPor:'Fatura, Documento Pessoal ou Receita Federal', icms:{val:'PODE',type:'ok'}, parcelamento:{val:'PODE',note:'Parcelamento, Empréstimo e Débito: todos aceitos',type:'ok'}, energiaInjetada:{val:'CONDICIONAL',note:'Aceita apenas nas regiões marcadas com a tag Energia injetada e conforme o cálculo abaixo.',type:'warn'}, faturaCortada:'Sem restrição', documento:'Sem restrição', login:'Não precisa', extras:['Desconto social: aceito, desde que o consumo mínimo seja de 250 kWh. Tarifa Social / Baixa renda: NÃO aceita.'] },
+  igreen: { name:'IGREEN', mesRef:'≤ 3 meses anteriores ao atual', calculo:'12 – 6 – 3 – 2 – 1 meses', dadosPor:'Fatura, Documento Pessoal ou Receita Federal', icms:{val:'PODE',type:'ok'}, parcelamento:{val:'PODE',note:'Parcelamento, Empréstimo e Débito: todos aceitos',type:'ok'}, energiaInjetada:{val:'CONDICIONAL',note:'Aceita apenas nas regiões marcadas com a tag Energia injetada e conforme o cálculo abaixo.',type:'warn'}, faturaCortada:'Sem restrição', documento:'Sem restrição', login:'Não precisa', extras:['Desconto social: aceito, desde que o consumo mínimo seja de 250 kWh. Tarifa Social / Baixa renda: NÃO aceita.'] },
   edp: { name:'EDP', mesRef:'≤ 3 meses (contando com o atual)', calculo:'6 meses', dadosPor:'Fatura', icms:{val:'NÃO PODE',type:'deny'}, parcelamento:{val:'COND.',note:'Débito em aberto: NÃO (aceita com comprovante de pagamento) / Parcelamento e Empréstimo: PODE',type:'cond'}, energiaInjetada:{val:'NÃO PODE',type:'deny'}, faturaCortada:'Sem restrição', documento:'Completo (frente e verso). Recusar: preto e branco, muito antigos, foto de criança', login:'Exige login e senha (obrigatório). É obrigatório conferir o login e a senha que o licenciado cadastrou no sistema iGreen no site da distribuidora. Validar se a instalação está cadastrada no site da distribuidora.', loginLink:'https://cpflb2cprd.b2clogin.com/cpflb2cprd.onmicrosoft.com/b2c_1a_signup_signin_mfa_front/oauth2/v2.0/authorize?p=B2C_1A_SIGNUP_SIGNIN_MFA_FRONT&client_id=17d5831d-6741-4670-8085-d1d34e37aec1&nonce=defaultNonce&redirect_uri=https%3A%2F%2Fwww.cpfl.com.br%2Fb2c-auth%2Freceive-token&scope=17d5831d-6741-4670-8085-d1d34e37aec1%20offline_access&response_type=code&prompt=login&response_mode=query', extras:[
     '⚡ Energia Reativa: ACEITA.',
     '🔁 Troca de instalação: reemitir se número diferente da fatura. Não reemitir se instalação = número do cliente ou diferença for apenas zeros à esquerda.',
